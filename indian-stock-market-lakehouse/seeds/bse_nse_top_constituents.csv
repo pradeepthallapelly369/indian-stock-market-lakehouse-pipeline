@@ -1,0 +1,502 @@
+symbol,exchange,company_name,sector,market_cap_rank
+360ONE.NS,NSE,360 ONE WAM Ltd.,Financial Services,1
+3MINDIA.NS,NSE,3M India Ltd.,Diversified,2
+ABB.NS,NSE,ABB India Ltd.,Capital Goods,3
+ACC.NS,NSE,ACC Ltd.,Construction Materials,4
+ACMESOLAR.NS,NSE,ACME Solar Holdings Ltd.,Power,5
+AIAENG.NS,NSE,AIA Engineering Ltd.,Capital Goods,6
+APLAPOLLO.NS,NSE,APL Apollo Tubes Ltd.,Capital Goods,7
+AUBANK.NS,NSE,AU Small Finance Bank Ltd.,Financial Services,8
+AWL.NS,NSE,AWL Agri Business Ltd.,Fast Moving Consumer Goods,9
+AADHARHFC.NS,NSE,Aadhar Housing Finance Ltd.,Financial Services,10
+AARTIIND.NS,NSE,Aarti Industries Ltd.,Chemicals,11
+AAVAS.NS,NSE,Aavas Financiers Ltd.,Financial Services,12
+ABBOTINDIA.NS,NSE,Abbott India Ltd.,Healthcare,13
+ACE.NS,NSE,Action Construction Equipment Ltd.,Capital Goods,14
+ACUTAAS.NS,NSE,Acutaas Chemicals Ltd.,Healthcare,15
+ADANIENSOL.NS,NSE,Adani Energy Solutions Ltd.,Power,16
+ADANIENT.NS,NSE,Adani Enterprises Ltd.,Metals & Mining,17
+ADANIGREEN.NS,NSE,Adani Green Energy Ltd.,Power,18
+ADANIPORTS.NS,NSE,Adani Ports and Special Economic Zone Ltd.,Services,19
+ADANIPOWER.NS,NSE,Adani Power Ltd.,Power,20
+ATGL.NS,NSE,Adani Total Gas Ltd.,Oil Gas & Consumable Fuels,21
+ABCAPITAL.NS,NSE,Aditya Birla Capital Ltd.,Financial Services,22
+ABFRL.NS,NSE,Aditya Birla Fashion and Retail Ltd.,Consumer Services,23
+ABLBL.NS,NSE,Aditya Birla Lifestyle Brands Ltd.,Consumer Services,24
+ABREL.NS,NSE,Aditya Birla Real Estate Ltd.,Realty,25
+ABSLAMC.NS,NSE,Aditya Birla Sun Life AMC Ltd.,Financial Services,26
+CPPLUS.NS,NSE,Aditya Infotech Ltd.,Capital Goods,27
+AEGISLOG.NS,NSE,Aegis Logistics Ltd.,Oil Gas & Consumable Fuels,28
+AEGISVOPAK.NS,NSE,Aegis Vopak Terminals Ltd.,Oil Gas & Consumable Fuels,29
+AFCONS.NS,NSE,Afcons Infrastructure Ltd.,Construction,30
+AFFLE.NS,NSE,Affle 3i Ltd.,Information Technology,31
+AJANTPHARM.NS,NSE,Ajanta Pharmaceuticals Ltd.,Healthcare,32
+ALKEM.NS,NSE,Alkem Laboratories Ltd.,Healthcare,33
+ABDL.NS,NSE,Allied Blenders and Distillers Ltd.,Fast Moving Consumer Goods,34
+ARE&M.NS,NSE,Amara Raja Energy & Mobility Ltd.,Automobile and Auto Components,35
+AMBER.NS,NSE,Amber Enterprises India Ltd.,Consumer Durables,36
+AMBUJACEM.NS,NSE,Ambuja Cements Ltd.,Construction Materials,37
+ANANDRATHI.NS,NSE,Anand Rathi Wealth Ltd.,Financial Services,38
+ANANTRAJ.NS,NSE,Anant Raj Ltd.,Realty,39
+ANGELONE.NS,NSE,Angel One Ltd.,Financial Services,40
+ANTHEM.NS,NSE,Anthem Biosciences Ltd.,Healthcare,41
+ANURAS.NS,NSE,Anupam Rasayan India Ltd.,Chemicals,42
+APARINDS.NS,NSE,Apar Industries Ltd.,Capital Goods,43
+APOLLOHOSP.NS,NSE,Apollo Hospitals Enterprise Ltd.,Healthcare,44
+APOLLOTYRE.NS,NSE,Apollo Tyres Ltd.,Automobile and Auto Components,45
+APTUS.NS,NSE,Aptus Value Housing Finance India Ltd.,Financial Services,46
+ASAHIINDIA.NS,NSE,Asahi India Glass Ltd.,Automobile and Auto Components,47
+ASHOKLEY.NS,NSE,Ashok Leyland Ltd.,Capital Goods,48
+ASIANPAINT.NS,NSE,Asian Paints Ltd.,Consumer Durables,49
+ASTERDM.NS,NSE,Aster DM Quality Care Ltd.,Healthcare,50
+ASTRAL.NS,NSE,Astral Ltd.,Capital Goods,51
+ATHERENERG.NS,NSE,Ather Energy Ltd.,Automobile and Auto Components,52
+ATUL.NS,NSE,Atul Ltd.,Chemicals,53
+AUROPHARMA.NS,NSE,Aurobindo Pharma Ltd.,Healthcare,54
+AIIL.NS,NSE,Authum Investment & Infrastructure Ltd.,Financial Services,55
+DMART.NS,NSE,Avenue Supermarts Ltd.,Consumer Services,56
+AXISBANK.NS,NSE,Axis Bank Ltd.,Financial Services,57
+BEML.NS,NSE,BEML Ltd.,Capital Goods,58
+BLS.NS,NSE,BLS International Services Ltd.,Consumer Services,59
+BSE.NS,NSE,BSE Ltd.,Financial Services,60
+BAJAJ-AUTO.NS,NSE,Bajaj Auto Ltd.,Automobile and Auto Components,61
+BAJFINANCE.NS,NSE,Bajaj Finance Ltd.,Financial Services,62
+BAJAJFINSV.NS,NSE,Bajaj Finserv Ltd.,Financial Services,63
+BAJAJHLDNG.NS,NSE,Bajaj Holdings & Investment Ltd.,Financial Services,64
+BAJAJHFL.NS,NSE,Bajaj Housing Finance Ltd.,Financial Services,65
+BALKRISIND.NS,NSE,Balkrishna Industries Ltd.,Automobile and Auto Components,66
+BALRAMCHIN.NS,NSE,Balrampur Chini Mills Ltd.,Fast Moving Consumer Goods,67
+BANDHANBNK.NS,NSE,Bandhan Bank Ltd.,Financial Services,68
+BANKBARODA.NS,NSE,Bank of Baroda,Financial Services,69
+BANKINDIA.NS,NSE,Bank of India,Financial Services,70
+MAHABANK.NS,NSE,Bank of Maharashtra,Financial Services,71
+BATAINDIA.NS,NSE,Bata India Ltd.,Consumer Durables,72
+BAYERCROP.NS,NSE,Bayer Cropscience Ltd.,Chemicals,73
+BELRISE.NS,NSE,Belrise Industries Ltd.,Automobile and Auto Components,74
+BERGEPAINT.NS,NSE,Berger Paints India Ltd.,Consumer Durables,75
+BDL.NS,NSE,Bharat Dynamics Ltd.,Capital Goods,76
+BEL.NS,NSE,Bharat Electronics Ltd.,Capital Goods,77
+BHARATFORG.NS,NSE,Bharat Forge Ltd.,Automobile and Auto Components,78
+BHEL.NS,NSE,Bharat Heavy Electricals Ltd.,Capital Goods,79
+BPCL.NS,NSE,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,80
+BHARTIARTL.NS,NSE,Bharti Airtel Ltd.,Telecommunication,81
+BHARTIHEXA.NS,NSE,Bharti Hexacom Ltd.,Telecommunication,82
+BIKAJI.NS,NSE,Bikaji Foods International Ltd.,Fast Moving Consumer Goods,83
+GROWW.NS,NSE,Billionbrains Garage Ventures Ltd.,Financial Services,84
+BIOCON.NS,NSE,Biocon Ltd.,Healthcare,85
+BSOFT.NS,NSE,Birlasoft Ltd.,Information Technology,86
+BLUEDART.NS,NSE,Blue Dart Express Ltd.,Services,87
+BLUEJET.NS,NSE,Blue Jet Healthcare Ltd.,Healthcare,88
+BLUESTARCO.NS,NSE,Blue Star Ltd.,Consumer Durables,89
+BBTC.NS,NSE,Bombay Burmah Trading Corporation Ltd.,Fast Moving Consumer Goods,90
+BOSCHLTD.NS,NSE,Bosch Ltd.,Automobile and Auto Components,91
+FIRSTCRY.NS,NSE,Brainbees Solutions Ltd.,Consumer Services,92
+BRIGADE.NS,NSE,Brigade Enterprises Ltd.,Realty,93
+BRITANNIA.NS,NSE,Britannia Industries Ltd.,Fast Moving Consumer Goods,94
+MAPMYINDIA.NS,NSE,C.E. Info Systems Ltd.,Information Technology,95
+CCL.NS,NSE,CCL Products (I) Ltd.,Fast Moving Consumer Goods,96
+CESC.NS,NSE,CESC Ltd.,Power,97
+CGPOWER.NS,NSE,CG Power and Industrial Solutions Ltd.,Capital Goods,98
+CIEINDIA.NS,NSE,CIE Automotive India Ltd.,Automobile and Auto Components,99
+CRISIL.NS,NSE,CRISIL Ltd.,Financial Services,100
+CANFINHOME.NS,NSE,Can Fin Homes Ltd.,Financial Services,101
+CANBK.NS,NSE,Canara Bank,Financial Services,102
+CANHLIFE.NS,NSE,Canara HSBC Life Insurance Company Ltd.,Financial Services,103
+CAPLIPOINT.NS,NSE,Caplin Point Laboratories Ltd.,Healthcare,104
+CGCL.NS,NSE,Capri Global Capital Ltd.,Financial Services,105
+CARBORUNIV.NS,NSE,Carborundum Universal Ltd.,Capital Goods,106
+CARTRADE.NS,NSE,Cartrade Tech Ltd.,Consumer Services,107
+CASTROLIND.NS,NSE,Castrol India Ltd.,Oil Gas & Consumable Fuels,108
+CEATLTD.NS,NSE,Ceat Ltd.,Automobile and Auto Components,109
+CEMPRO.NS,NSE,Cemindia Projects Ltd.,Construction,110
+CENTRALBK.NS,NSE,Central Bank of India,Financial Services,111
+CDSL.NS,NSE,Central Depository Services (India) Ltd.,Financial Services,112
+CHALET.NS,NSE,Chalet Hotels Ltd.,Consumer Services,113
+CHAMBLFERT.NS,NSE,Chambal Fertilizers & Chemicals Ltd.,Chemicals,114
+CHENNPETRO.NS,NSE,Chennai Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,115
+CHOICEIN.NS,NSE,Choice International Ltd.,Financial Services,116
+CHOLAHLDNG.NS,NSE,Cholamandalam Financial Holdings Ltd.,Financial Services,117
+CHOLAFIN.NS,NSE,Cholamandalam Investment and Finance Company Ltd.,Financial Services,118
+CIPLA.NS,NSE,Cipla Ltd.,Healthcare,119
+CUB.NS,NSE,City Union Bank Ltd.,Financial Services,120
+CLEAN.NS,NSE,Clean Science and Technology Ltd.,Chemicals,121
+COALINDIA.NS,NSE,Coal India Ltd.,Oil Gas & Consumable Fuels,122
+COCHINSHIP.NS,NSE,Cochin Shipyard Ltd.,Capital Goods,123
+COFORGE.NS,NSE,Coforge Ltd.,Information Technology,124
+COHANCE.NS,NSE,Cohance Lifesciences Ltd.,Healthcare,125
+COLPAL.NS,NSE,Colgate Palmolive (India) Ltd.,Fast Moving Consumer Goods,126
+CAMS.NS,NSE,Computer Age Management Services Ltd.,Financial Services,127
+CONCORDBIO.NS,NSE,Concord Biotech Ltd.,Healthcare,128
+CONCOR.NS,NSE,Container Corporation of India Ltd.,Services,129
+COROMANDEL.NS,NSE,Coromandel International Ltd.,Chemicals,130
+CRAFTSMAN.NS,NSE,Craftsman Automation Ltd.,Automobile and Auto Components,131
+CREDITACC.NS,NSE,CreditAccess Grameen Ltd.,Financial Services,132
+CROMPTON.NS,NSE,Crompton Greaves Consumer Electricals Ltd.,Consumer Durables,133
+CUMMINSIND.NS,NSE,Cummins India Ltd.,Capital Goods,134
+CYIENT.NS,NSE,Cyient Ltd.,Information Technology,135
+DCMSHRIRAM.NS,NSE,DCM Shriram Ltd.,Diversified,136
+DLF.NS,NSE,DLF Ltd.,Realty,137
+DOMS.NS,NSE,DOMS Industries Ltd.,Fast Moving Consumer Goods,138
+DABUR.NS,NSE,Dabur India Ltd.,Fast Moving Consumer Goods,139
+DALBHARAT.NS,NSE,Dalmia Bharat Ltd.,Construction Materials,140
+DATAPATTNS.NS,NSE,Data Patterns (India) Ltd.,Capital Goods,141
+DEEPAKFERT.NS,NSE,Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,142
+DEEPAKNTR.NS,NSE,Deepak Nitrite Ltd.,Chemicals,143
+DELHIVERY.NS,NSE,Delhivery Ltd.,Services,144
+DEVYANI.NS,NSE,Devyani International Ltd.,Consumer Services,145
+DIVISLAB.NS,NSE,Divi's Laboratories Ltd.,Healthcare,146
+DIXON.NS,NSE,Dixon Technologies (India) Ltd.,Consumer Durables,147
+LALPATHLAB.NS,NSE,Dr. Lal Path Labs Ltd.,Healthcare,148
+DRREDDY.NS,NSE,Dr. Reddy's Laboratories Ltd.,Healthcare,149
+EIDPARRY.NS,NSE,E.I.D. Parry (India) Ltd.,Fast Moving Consumer Goods,150
+EIHOTEL.NS,NSE,EIH Ltd.,Consumer Services,151
+EICHERMOT.NS,NSE,Eicher Motors Ltd.,Automobile and Auto Components,152
+ELECON.NS,NSE,Elecon Engineering Co. Ltd.,Capital Goods,153
+ELGIEQUIP.NS,NSE,Elgi Equipments Ltd.,Capital Goods,154
+EMAMILTD.NS,NSE,Emami Ltd.,Fast Moving Consumer Goods,155
+EMCURE.NS,NSE,Emcure Pharmaceuticals Ltd.,Healthcare,156
+EMMVEE.NS,NSE,Emmvee Photovoltaic Power Ltd.,Capital Goods,157
+ENDURANCE.NS,NSE,Endurance Technologies Ltd.,Automobile and Auto Components,158
+ENGINERSIN.NS,NSE,Engineers India Ltd.,Construction,159
+ERIS.NS,NSE,Eris Lifesciences Ltd.,Healthcare,160
+ESCORTS.NS,NSE,Escorts Kubota Ltd.,Capital Goods,161
+ETERNAL.NS,NSE,Eternal Ltd.,Consumer Services,162
+EXIDEIND.NS,NSE,Exide Industries Ltd.,Automobile and Auto Components,163
+NYKAA.NS,NSE,FSN E-Commerce Ventures Ltd.,Consumer Services,164
+FEDERALBNK.NS,NSE,Federal Bank Ltd.,Financial Services,165
+FACT.NS,NSE,Fertilisers and Chemicals Travancore Ltd.,Chemicals,166
+FINCABLES.NS,NSE,Finolex Cables Ltd.,Capital Goods,167
+FSL.NS,NSE,Firstsource Solutions Ltd.,Services,168
+FIVESTAR.NS,NSE,Five-Star Business Finance Ltd.,Financial Services,169
+FORCEMOT.NS,NSE,Force Motors Ltd.,Automobile and Auto Components,170
+FORTIS.NS,NSE,Fortis Healthcare Ltd.,Healthcare,171
+GAIL.NS,NSE,GAIL (India) Ltd.,Oil Gas & Consumable Fuels,172
+GVT&D.NS,NSE,GE Vernova T&D India Ltd.,Capital Goods,173
+GMRAIRPORT.NS,NSE,GMR Airports Ltd.,Services,174
+GABRIEL.NS,NSE,Gabriel India Ltd.,Automobile and Auto Components,175
+GALLANTT.NS,NSE,Gallantt Ispat Ltd.,Capital Goods,176
+GRSE.NS,NSE,Garden Reach Shipbuilders & Engineers Ltd.,Capital Goods,177
+GICRE.NS,NSE,General Insurance Corporation of India,Financial Services,178
+GILLETTE.NS,NSE,Gillette India Ltd.,Fast Moving Consumer Goods,179
+GLAND.NS,NSE,Gland Pharma Ltd.,Healthcare,180
+GLAXO.NS,NSE,Glaxosmithkline Pharmaceuticals Ltd.,Healthcare,181
+GLENMARK.NS,NSE,Glenmark Pharmaceuticals Ltd.,Healthcare,182
+MEDANTA.NS,NSE,Global Health Ltd.,Healthcare,183
+GODIGIT.NS,NSE,Go Digit General Insurance Ltd.,Financial Services,184
+GPIL.NS,NSE,Godawari Power & Ispat Ltd.,Capital Goods,185
+GODFRYPHLP.NS,NSE,Godfrey Phillips India Ltd.,Fast Moving Consumer Goods,186
+GODREJCP.NS,NSE,Godrej Consumer Products Ltd.,Fast Moving Consumer Goods,187
+GODREJIND.NS,NSE,Godrej Industries Ltd.,Diversified,188
+GODREJPROP.NS,NSE,Godrej Properties Ltd.,Realty,189
+GRANULES.NS,NSE,Granules India Ltd.,Healthcare,190
+GRAPHITE.NS,NSE,Graphite India Ltd.,Capital Goods,191
+GRASIM.NS,NSE,Grasim Industries Ltd.,Construction Materials,192
+GRAVITA.NS,NSE,Gravita India Ltd.,Metals & Mining,193
+GESHIP.NS,NSE,Great Eastern Shipping Co. Ltd.,Services,194
+FLUOROCHEM.NS,NSE,Gujarat Fluorochemicals Ltd.,Chemicals,195
+GMDCLTD.NS,NSE,Gujarat Mineral Development Corporation Ltd.,Metals & Mining,196
+HEG.NS,NSE,H.E.G. Ltd.,Capital Goods,197
+HBLENGINE.NS,NSE,HBL Engineering Ltd.,Capital Goods,198
+HCLTECH.NS,NSE,HCL Technologies Ltd.,Information Technology,199
+HDBFS.NS,NSE,HDB Financial Services Ltd.,Financial Services,200
+HDFCAMC.NS,NSE,HDFC Asset Management Company Ltd.,Financial Services,201
+HDFCBANK.NS,NSE,HDFC Bank Ltd.,Financial Services,202
+HDFCLIFE.NS,NSE,HDFC Life Insurance Company Ltd.,Financial Services,203
+HFCL.NS,NSE,HFCL Ltd.,Telecommunication,204
+HAVELLS.NS,NSE,Havells India Ltd.,Consumer Durables,205
+HEROMOTOCO.NS,NSE,Hero MotoCorp Ltd.,Automobile and Auto Components,206
+HEXT.NS,NSE,Hexaware Technologies Ltd.,Information Technology,207
+HSCL.NS,NSE,Himadri Speciality Chemical Ltd.,Chemicals,208
+HINDALCO.NS,NSE,Hindalco Industries Ltd.,Metals & Mining,209
+HAL.NS,NSE,Hindustan Aeronautics Ltd.,Capital Goods,210
+HINDCOPPER.NS,NSE,Hindustan Copper Ltd.,Metals & Mining,211
+HINDPETRO.NS,NSE,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,212
+HINDUNILVR.NS,NSE,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,213
+HINDZINC.NS,NSE,Hindustan Zinc Ltd.,Metals & Mining,214
+POWERINDIA.NS,NSE,Hitachi Energy India Ltd.,Capital Goods,215
+HOMEFIRST.NS,NSE,Home First Finance Company India Ltd.,Financial Services,216
+HONASA.NS,NSE,Honasa Consumer Ltd.,Fast Moving Consumer Goods,217
+HONAUT.NS,NSE,Honeywell Automation India Ltd.,Capital Goods,218
+HUDCO.NS,NSE,Housing & Urban Development Corporation Ltd.,Financial Services,219
+HYUNDAI.NS,NSE,Hyundai Motor India Ltd.,Automobile and Auto Components,220
+ICICIBANK.NS,NSE,ICICI Bank Ltd.,Financial Services,221
+ICICIGI.NS,NSE,ICICI Lombard General Insurance Company Ltd.,Financial Services,222
+ICICIAMC.NS,NSE,ICICI Prudential Asset Management Company Ltd.,Financial Services,223
+ICICIPRULI.NS,NSE,ICICI Prudential Life Insurance Company Ltd.,Financial Services,224
+IDBI.NS,NSE,IDBI Bank Ltd.,Financial Services,225
+IDFCFIRSTB.NS,NSE,IDFC First Bank Ltd.,Financial Services,226
+IFCI.NS,NSE,IFCI Ltd.,Financial Services,227
+IIFL.NS,NSE,IIFL Finance Ltd.,Financial Services,228
+IRB.NS,NSE,IRB Infrastructure Developers Ltd.,Construction,229
+IRCON.NS,NSE,IRCON International Ltd.,Construction,230
+ITCHOTELS.NS,NSE,ITC Hotels Ltd.,Consumer Services,231
+ITC.NS,NSE,ITC Ltd.,Fast Moving Consumer Goods,232
+ITI.NS,NSE,ITI Ltd.,Telecommunication,233
+INDGN.NS,NSE,Indegene Ltd.,Healthcare,234
+INDIACEM.NS,NSE,India Cements Ltd.,Construction Materials,235
+INDIAMART.NS,NSE,Indiamart Intermesh Ltd.,Consumer Services,236
+INDIANB.NS,NSE,Indian Bank,Financial Services,237
+IEX.NS,NSE,Indian Energy Exchange Ltd.,Financial Services,238
+INDHOTEL.NS,NSE,Indian Hotels Co. Ltd.,Consumer Services,239
+IOC.NS,NSE,Indian Oil Corporation Ltd.,Oil Gas & Consumable Fuels,240
+IOB.NS,NSE,Indian Overseas Bank,Financial Services,241
+IRCTC.NS,NSE,Indian Railway Catering And Tourism Corporation Ltd.,Consumer Services,242
+IRFC.NS,NSE,Indian Railway Finance Corporation Ltd.,Financial Services,243
+IREDA.NS,NSE,Indian Renewable Energy Development Agency Ltd.,Financial Services,244
+IGL.NS,NSE,Indraprastha Gas Ltd.,Oil Gas & Consumable Fuels,245
+INDUSTOWER.NS,NSE,Indus Towers Ltd.,Telecommunication,246
+INDUSINDBK.NS,NSE,IndusInd Bank Ltd.,Financial Services,247
+NAUKRI.NS,NSE,Info Edge (India) Ltd.,Consumer Services,248
+INFY.NS,NSE,Infosys Ltd.,Information Technology,249
+INOXWIND.NS,NSE,Inox Wind Ltd.,Capital Goods,250
+INTELLECT.NS,NSE,Intellect Design Arena Ltd.,Information Technology,251
+INDIGO.NS,NSE,InterGlobe Aviation Ltd.,Services,252
+IGIL.NS,NSE,International Gemological Institute Ltd.,Services,253
+IKS.NS,NSE,Inventurus Knowledge Solutions Ltd.,Information Technology,254
+IPCALAB.NS,NSE,Ipca Laboratories Ltd.,Healthcare,255
+JKCEMENT.NS,NSE,J.K. Cement Ltd.,Construction Materials,256
+JBMA.NS,NSE,JBM Auto Ltd.,Automobile and Auto Components,257
+JKTYRE.NS,NSE,JK Tyre & Industries Ltd.,Automobile and Auto Components,258
+JMFINANCIL.NS,NSE,JM Financial Ltd.,Financial Services,259
+JSWCEMENT.NS,NSE,JSW Cement Ltd.,Construction Materials,260
+JSWDULUX.NS,NSE,JSW Dulux Ltd.,Consumer Durables,261
+JSWENERGY.NS,NSE,JSW Energy Ltd.,Power,262
+JSWINFRA.NS,NSE,JSW Infrastructure Ltd.,Services,263
+JSWSTEEL.NS,NSE,JSW Steel Ltd.,Metals & Mining,264
+JAINREC.NS,NSE,Jain Resource Recycling Ltd.,Metals & Mining,265
+JPPOWER.NS,NSE,Jaiprakash Power Ventures Ltd.,Power,266
+J&KBANK.NS,NSE,Jammu & Kashmir Bank Ltd.,Financial Services,267
+JINDALSAW.NS,NSE,Jindal Saw Ltd.,Capital Goods,268
+JSL.NS,NSE,Jindal Stainless Ltd.,Metals & Mining,269
+JINDALSTEL.NS,NSE,Jindal Steel Ltd.,Metals & Mining,270
+JIOFIN.NS,NSE,Jio Financial Services Ltd.,Financial Services,271
+JUBLFOOD.NS,NSE,Jubilant Foodworks Ltd.,Consumer Services,272
+JUBLINGREA.NS,NSE,Jubilant Ingrevia Ltd.,Chemicals,273
+JUBLPHARMA.NS,NSE,Jubilant Pharmova Ltd.,Healthcare,274
+JWL.NS,NSE,Jupiter Wagons Ltd.,Capital Goods,275
+JYOTICNC.NS,NSE,Jyoti CNC Automation Ltd.,Capital Goods,276
+KPRMILL.NS,NSE,K.P.R. Mill Ltd.,Textiles,277
+KEI.NS,NSE,KEI Industries Ltd.,Capital Goods,278
+KPITTECH.NS,NSE,KPIT Technologies Ltd.,Information Technology,279
+KAJARIACER.NS,NSE,Kajaria Ceramics Ltd.,Consumer Durables,280
+KPIL.NS,NSE,Kalpataru Projects International Ltd.,Construction,281
+KALYANKJIL.NS,NSE,Kalyan Jewellers India Ltd.,Consumer Durables,282
+KARURVYSYA.NS,NSE,Karur Vysya Bank Ltd.,Financial Services,283
+KAYNES.NS,NSE,Kaynes Technology India Ltd.,Capital Goods,284
+KEC.NS,NSE,Kec International Ltd.,Construction,285
+KFINTECH.NS,NSE,Kfin Technologies Ltd.,Financial Services,286
+KIRLOSENG.NS,NSE,Kirloskar Oil Eng Ltd.,Capital Goods,287
+KOTAKBANK.NS,NSE,Kotak Mahindra Bank Ltd.,Financial Services,288
+KIMS.NS,NSE,Krishna Institute of Medical Sciences Ltd.,Healthcare,289
+LTF.NS,NSE,L&T Finance Ltd.,Financial Services,290
+LTTS.NS,NSE,L&T Technology Services Ltd.,Information Technology,291
+LGEINDIA.NS,NSE,LG Electronics India Ltd.,Consumer Durables,292
+LICHSGFIN.NS,NSE,LIC Housing Finance Ltd.,Financial Services,293
+LTFOODS.NS,NSE,LT Foods Ltd.,Fast Moving Consumer Goods,294
+LTM.NS,NSE,LTM Ltd.,Information Technology,295
+LT.NS,NSE,Larsen & Toubro Ltd.,Construction,296
+LATENTVIEW.NS,NSE,Latent View Analytics Ltd.,Information Technology,297
+LAURUSLABS.NS,NSE,Laurus Labs Ltd.,Healthcare,298
+THELEELA.NS,NSE,Leela Palaces Hotels & Resorts Ltd.,Consumer Services,299
+LEMONTREE.NS,NSE,Lemon Tree Hotels Ltd.,Consumer Services,300
+LENSKART.NS,NSE,Lenskart Solutions Ltd.,Consumer Services,301
+LICI.NS,NSE,Life Insurance Corporation of India,Financial Services,302
+LINDEINDIA.NS,NSE,Linde India Ltd.,Chemicals,303
+LLOYDSME.NS,NSE,Lloyds Metals And Energy Ltd.,Metals & Mining,304
+LODHA.NS,NSE,Lodha Developers Ltd.,Realty,305
+LUPIN.NS,NSE,Lupin Ltd.,Healthcare,306
+MMTC.NS,NSE,MMTC Ltd.,Services,307
+MRF.NS,NSE,MRF Ltd.,Automobile and Auto Components,308
+MGL.NS,NSE,Mahanagar Gas Ltd.,Oil Gas & Consumable Fuels,309
+M&MFIN.NS,NSE,Mahindra & Mahindra Financial Services Ltd.,Financial Services,310
+M&M.NS,NSE,Mahindra & Mahindra Ltd.,Automobile and Auto Components,311
+MANAPPURAM.NS,NSE,Manappuram Finance Ltd.,Financial Services,312
+MRPL.NS,NSE,Mangalore Refinery & Petrochemicals Ltd.,Oil Gas & Consumable Fuels,313
+MANKIND.NS,NSE,Mankind Pharma Ltd.,Healthcare,314
+MARICO.NS,NSE,Marico Ltd.,Fast Moving Consumer Goods,315
+MARUTI.NS,NSE,Maruti Suzuki India Ltd.,Automobile and Auto Components,316
+MFSL.NS,NSE,Max Financial Services Ltd.,Financial Services,317
+MAXHEALTH.NS,NSE,Max Healthcare Institute Ltd.,Healthcare,318
+MAZDOCK.NS,NSE,Mazagoan Dock Shipbuilders Ltd.,Capital Goods,319
+MEESHO.NS,NSE,Meesho Ltd.,Consumer Services,320
+MINDACORP.NS,NSE,Minda Corporation Ltd.,Automobile and Auto Components,321
+MSUMI.NS,NSE,Motherson Sumi Wiring India Ltd.,Automobile and Auto Components,322
+MOTILALOFS.NS,NSE,Motilal Oswal Financial Services Ltd.,Financial Services,323
+MPHASIS.NS,NSE,MphasiS Ltd.,Information Technology,324
+MCX.NS,NSE,Multi Commodity Exchange of India Ltd.,Financial Services,325
+MUTHOOTFIN.NS,NSE,Muthoot Finance Ltd.,Financial Services,326
+NATCOPHARM.NS,NSE,NATCO Pharma Ltd.,Healthcare,327
+NBCC.NS,NSE,NBCC (India) Ltd.,Construction,328
+NCC.NS,NSE,NCC Ltd.,Construction,329
+NHPC.NS,NSE,NHPC Ltd.,Power,330
+NLCINDIA.NS,NSE,NLC India Ltd.,Power,331
+NMDC.NS,NSE,NMDC Ltd.,Metals & Mining,332
+NSLNISP.NS,NSE,NMDC Steel Ltd.,Metals & Mining,333
+NTPCGREEN.NS,NSE,NTPC Green Energy Ltd.,Power,334
+NTPC.NS,NSE,NTPC Ltd.,Power,335
+NH.NS,NSE,Narayana Hrudayalaya Ltd.,Healthcare,336
+NATIONALUM.NS,NSE,National Aluminium Co. Ltd.,Metals & Mining,337
+NAVA.NS,NSE,Nava Ltd.,Power,338
+NAVINFLUOR.NS,NSE,Navin Fluorine International Ltd.,Chemicals,339
+NESTLEIND.NS,NSE,Nestle India Ltd.,Fast Moving Consumer Goods,340
+NETWEB.NS,NSE,Netweb Technologies India Ltd.,Information Technology,341
+NEULANDLAB.NS,NSE,Neuland Laboratories Ltd.,Healthcare,342
+NEWGEN.NS,NSE,Newgen Software Technologies Ltd.,Information Technology,343
+NAM-INDIA.NS,NSE,Nippon Life India Asset Management Ltd.,Financial Services,344
+NIVABUPA.NS,NSE,Niva Bupa Health Insurance Company Ltd.,Financial Services,345
+NUVAMA.NS,NSE,Nuvama Wealth Management Ltd.,Financial Services,346
+NUVOCO.NS,NSE,Nuvoco Vistas Corporation Ltd.,Construction Materials,347
+OBEROIRLTY.NS,NSE,Oberoi Realty Ltd.,Realty,348
+ONGC.NS,NSE,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,349
+OIL.NS,NSE,Oil India Ltd.,Oil Gas & Consumable Fuels,350
+OLAELEC.NS,NSE,Ola Electric Mobility Ltd.,Automobile and Auto Components,351
+OLECTRA.NS,NSE,Olectra Greentech Ltd.,Automobile and Auto Components,352
+PAYTM.NS,NSE,One 97 Communications Ltd.,Financial Services,353
+ONESOURCE.NS,NSE,Onesource Specialty Pharma Ltd.,Healthcare,354
+OFSS.NS,NSE,Oracle Financial Services Software Ltd.,Information Technology,355
+POLICYBZR.NS,NSE,PB Fintech Ltd.,Financial Services,356
+PCBL.NS,NSE,PCBL Chemical Ltd.,Chemicals,357
+PGEL.NS,NSE,PG Electroplast Ltd.,Consumer Durables,358
+PIIND.NS,NSE,PI Industries Ltd.,Chemicals,359
+PNBHOUSING.NS,NSE,PNB Housing Finance Ltd.,Financial Services,360
+PTCIL.NS,NSE,PTC Industries Ltd.,Capital Goods,361
+PVRINOX.NS,NSE,PVR INOX Ltd.,Media Entertainment & Publication,362
+PAGEIND.NS,NSE,Page Industries Ltd.,Textiles,363
+PARADEEP.NS,NSE,Paradeep Phosphates Ltd.,Chemicals,364
+PATANJALI.NS,NSE,Patanjali Foods Ltd.,Fast Moving Consumer Goods,365
+PERSISTENT.NS,NSE,Persistent Systems Ltd.,Information Technology,366
+PETRONET.NS,NSE,Petronet LNG Ltd.,Oil Gas & Consumable Fuels,367
+PFIZER.NS,NSE,Pfizer Ltd.,Healthcare,368
+PHOENIXLTD.NS,NSE,Phoenix Mills Ltd.,Realty,369
+PWL.NS,NSE,Physicswallah Ltd.,Consumer Services,370
+PIDILITIND.NS,NSE,Pidilite Industries Ltd.,Chemicals,371
+PINELABS.NS,NSE,Pine Labs Ltd.,Financial Services,372
+PIRAMALFIN.NS,NSE,Piramal Finance Ltd.,Financial Services,373
+PPLPHARMA.NS,NSE,Piramal Pharma Ltd.,Healthcare,374
+POLYMED.NS,NSE,Poly Medicure Ltd.,Healthcare,375
+POLYCAB.NS,NSE,Polycab India Ltd.,Capital Goods,376
+POONAWALLA.NS,NSE,Poonawalla Fincorp Ltd.,Financial Services,377
+PFC.NS,NSE,Power Finance Corporation Ltd.,Financial Services,378
+POWERGRID.NS,NSE,Power Grid Corporation of India Ltd.,Power,379
+PREMIERENE.NS,NSE,Premier Energies Ltd.,Capital Goods,380
+PRESTIGE.NS,NSE,Prestige Estates Projects Ltd.,Realty,381
+PFOCUS.NS,NSE,Prime Focus Ltd.,Media Entertainment & Publication,382
+PNB.NS,NSE,Punjab National Bank,Financial Services,383
+RRKABEL.NS,NSE,R R Kabel Ltd.,Capital Goods,384
+RBLBANK.NS,NSE,RBL Bank Ltd.,Financial Services,385
+RECLTD.NS,NSE,REC Ltd.,Financial Services,386
+RHIM.NS,NSE,RHI MAGNESITA INDIA LTD.,Capital Goods,387
+RITES.NS,NSE,RITES Ltd.,Construction,388
+RADICO.NS,NSE,Radico Khaitan Ltd,Fast Moving Consumer Goods,389
+RVNL.NS,NSE,Rail Vikas Nigam Ltd.,Construction,390
+RAILTEL.NS,NSE,Railtel Corporation Of India Ltd.,Telecommunication,391
+RAINBOW.NS,NSE,Rainbow Childrens Medicare Ltd.,Healthcare,392
+RKFORGE.NS,NSE,Ramkrishna Forgings Ltd.,Automobile and Auto Components,393
+REDINGTON.NS,NSE,Redington Ltd.,Services,394
+RELIANCE.NS,NSE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,395
+RPOWER.NS,NSE,Reliance Power Ltd.,Power,396
+SBFC.NS,NSE,SBFC Finance Ltd.,Financial Services,397
+SBICARD.NS,NSE,SBI Cards and Payment Services Ltd.,Financial Services,398
+SBILIFE.NS,NSE,SBI Life Insurance Company Ltd.,Financial Services,399
+SJVN.NS,NSE,SJVN Ltd.,Power,400
+SRF.NS,NSE,SRF Ltd.,Chemicals,401
+SAGILITY.NS,NSE,Sagility Ltd.,Information Technology,402
+SAILIFE.NS,NSE,Sai Life Sciences Ltd.,Healthcare,403
+SAMMAANCAP.NS,NSE,Sammaan Capital Ltd.,Financial Services,404
+MOTHERSON.NS,NSE,Samvardhana Motherson International Ltd.,Automobile and Auto Components,405
+SAPPHIRE.NS,NSE,Sapphire Foods India Ltd.,Consumer Services,406
+SARDAEN.NS,NSE,Sarda Energy and Minerals Ltd.,Metals & Mining,407
+SAREGAMA.NS,NSE,Saregama India Ltd,Media Entertainment & Publication,408
+SCHAEFFLER.NS,NSE,Schaeffler India Ltd.,Automobile and Auto Components,409
+SCHNEIDER.NS,NSE,Schneider Electric Infrastructure Ltd.,Capital Goods,410
+SCI.NS,NSE,Shipping Corporation of India Ltd.,Services,411
+SHREECEM.NS,NSE,Shree Cement Ltd.,Construction Materials,412
+SHRIRAMFIN.NS,NSE,Shriram Finance Ltd.,Financial Services,413
+SHYAMMETL.NS,NSE,Shyam Metalics and Energy Ltd.,Capital Goods,414
+ENRIN.NS,NSE,Siemens Energy India Ltd.,Capital Goods,415
+SIEMENS.NS,NSE,Siemens Ltd.,Capital Goods,416
+SIGNATURE.NS,NSE,Signatureglobal (India) Ltd.,Realty,417
+SOBHA.NS,NSE,Sobha Ltd.,Realty,418
+SOLARINDS.NS,NSE,Solar Industries India Ltd.,Chemicals,419
+SONACOMS.NS,NSE,Sona BLW Precision Forgings Ltd.,Automobile and Auto Components,420
+SONATSOFTW.NS,NSE,Sonata Software Ltd.,Information Technology,421
+STARHEALTH.NS,NSE,Star Health and Allied Insurance Company Ltd.,Financial Services,422
+SBIN.NS,NSE,State Bank of India,Financial Services,423
+SAIL.NS,NSE,Steel Authority of India Ltd.,Metals & Mining,424
+SUMICHEM.NS,NSE,Sumitomo Chemical India Ltd.,Chemicals,425
+SUNPHARMA.NS,NSE,Sun Pharmaceutical Industries Ltd.,Healthcare,426
+SUNTV.NS,NSE,Sun TV Network Ltd.,Media Entertainment & Publication,427
+SUNDARMFIN.NS,NSE,Sundaram Finance Ltd.,Financial Services,428
+SUPREMEIND.NS,NSE,Supreme Industries Ltd.,Capital Goods,429
+SPLPETRO.NS,NSE,Supreme Petrochem Ltd.,Chemicals,430
+SUZLON.NS,NSE,Suzlon Energy Ltd.,Capital Goods,431
+SWANCORP.NS,NSE,Swan Corp Ltd.,Chemicals,432
+SWIGGY.NS,NSE,Swiggy Ltd.,Consumer Services,433
+SYNGENE.NS,NSE,Syngene International Ltd.,Healthcare,434
+SYRMA.NS,NSE,Syrma SGS Technology Ltd.,Capital Goods,435
+TBOTEK.NS,NSE,TBO Tek Ltd.,Consumer Services,436
+TVSMOTOR.NS,NSE,TVS Motor Company Ltd.,Automobile and Auto Components,437
+TATACAP.NS,NSE,Tata Capital Ltd.,Financial Services,438
+TATACHEM.NS,NSE,Tata Chemicals Ltd.,Chemicals,439
+TATACOMM.NS,NSE,Tata Communications Ltd.,Telecommunication,440
+TCS.NS,NSE,Tata Consultancy Services Ltd.,Information Technology,441
+TATACONSUM.NS,NSE,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,442
+TATAELXSI.NS,NSE,Tata Elxsi Ltd.,Information Technology,443
+TATAINVEST.NS,NSE,Tata Investment Corporation Ltd.,Financial Services,444
+TMCV.NS,NSE,Tata Motors Ltd.,Capital Goods,445
+TMPV.NS,NSE,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,446
+TATAPOWER.NS,NSE,Tata Power Co. Ltd.,Power,447
+TATASTEEL.NS,NSE,Tata Steel Ltd.,Metals & Mining,448
+TATATECH.NS,NSE,Tata Technologies Ltd.,Information Technology,449
+TTML.NS,NSE,Tata Teleservices (Maharashtra) Ltd.,Telecommunication,450
+TECHM.NS,NSE,Tech Mahindra Ltd.,Information Technology,451
+TECHNOE.NS,NSE,Techno Electric & Engineering Company Ltd.,Construction,452
+TEGA.NS,NSE,Tega Industries Ltd.,Capital Goods,453
+TEJASNET.NS,NSE,Tejas Networks Ltd.,Telecommunication,454
+TENNIND.NS,NSE,Tenneco Clean Air India Ltd.,Automobile and Auto Components,455
+NIACL.NS,NSE,The New India Assurance Company Ltd.,Financial Services,456
+RAMCOCEM.NS,NSE,The Ramco Cements Ltd.,Construction Materials,457
+THERMAX.NS,NSE,Thermax Ltd.,Capital Goods,458
+TIMKEN.NS,NSE,Timken India Ltd.,Capital Goods,459
+TITAGARH.NS,NSE,Titagarh Rail Systems Ltd.,Capital Goods,460
+TITAN.NS,NSE,Titan Company Ltd.,Consumer Durables,461
+TORNTPHARM.NS,NSE,Torrent Pharmaceuticals Ltd.,Healthcare,462
+TORNTPOWER.NS,NSE,Torrent Power Ltd.,Power,463
+TARIL.NS,NSE,Transformers And Rectifiers (India) Ltd.,Capital Goods,464
+TRAVELFOOD.NS,NSE,Travel Food Services Ltd.,Consumer Services,465
+TRENT.NS,NSE,Trent Ltd.,Consumer Services,466
+TRIDENT.NS,NSE,Trident Ltd.,Textiles,467
+TRITURBINE.NS,NSE,Triveni Turbine Ltd.,Capital Goods,468
+TIINDIA.NS,NSE,Tube Investments of India Ltd.,Automobile and Auto Components,469
+UCOBANK.NS,NSE,UCO Bank,Financial Services,470
+UNOMINDA.NS,NSE,UNO Minda Ltd.,Automobile and Auto Components,471
+UPL.NS,NSE,UPL Ltd.,Chemicals,472
+UTIAMC.NS,NSE,UTI Asset Management Company Ltd.,Financial Services,473
+ULTRACEMCO.NS,NSE,UltraTech Cement Ltd.,Construction Materials,474
+UNIONBANK.NS,NSE,Union Bank of India,Financial Services,475
+UBL.NS,NSE,United Breweries Ltd.,Fast Moving Consumer Goods,476
+UNITDSPR.NS,NSE,United Spirits Ltd.,Fast Moving Consumer Goods,477
+URBANCO.NS,NSE,Urban Company Ltd.,Consumer Services,478
+USHAMART.NS,NSE,Usha Martin Ltd.,Capital Goods,479
+VTL.NS,NSE,Vardhman Textiles Ltd.,Textiles,480
+VBL.NS,NSE,Varun Beverages Ltd.,Fast Moving Consumer Goods,481
+VEDL.NS,NSE,Vedanta Ltd.,Metals & Mining,482
+VIJAYA.NS,NSE,Vijaya Diagnostic Centre Ltd.,Healthcare,483
+VMM.NS,NSE,Vishal Mega Mart Ltd.,Consumer Services,484
+IDEA.NS,NSE,Vodafone Idea Ltd.,Telecommunication,485
+VOLTAS.NS,NSE,Voltas Ltd.,Consumer Durables,486
+WAAREEENER.NS,NSE,Waaree Energies Ltd.,Capital Goods,487
+WELCORP.NS,NSE,Welspun Corp Ltd.,Capital Goods,488
+WELSPUNLIV.NS,NSE,Welspun Living Ltd.,Textiles,489
+WHIRLPOOL.NS,NSE,Whirlpool of India Ltd.,Consumer Durables,490
+WIPRO.NS,NSE,Wipro Ltd.,Information Technology,491
+WOCKPHARMA.NS,NSE,Wockhardt Ltd.,Healthcare,492
+YESBANK.NS,NSE,Yes Bank Ltd.,Financial Services,493
+ZFCVINDIA.NS,NSE,ZF Commercial Vehicle Control Systems India Ltd.,Automobile and Auto Components,494
+ZEEL.NS,NSE,Zee Entertainment Enterprises Ltd.,Media Entertainment & Publication,495
+ZENTEC.NS,NSE,Zen Technologies Ltd.,Capital Goods,496
+ZENSARTECH.NS,NSE,Zensar Technolgies Ltd.,Information Technology,497
+ZYDUSLIFE.NS,NSE,Zydus Lifesciences Ltd.,Healthcare,498
+ZYDUSWELL.NS,NSE,Zydus Wellness Ltd.,Fast Moving Consumer Goods,499
+ECLERX.NS,NSE,eClerx Services Ltd.,Services,500
+^NSEI,NSE,Nifty 50 Index,Index,9999

@@ -1,0 +1,43 @@
+version: 2
+
+sources:
+  - name: market_data
+    database: workspace
+    schema: raw_layer
+    tables:
+      - name: stock_market_prices
+      - name: market_index_prices
+
+  - name: raw_banking
+    database: workspace
+    schema: raw_layer
+    tables:
+      - name: transactions
+      - name: loans
+
+models:
+  - name: stg_stock_prices
+    description: "Normalized live market data for Indian stocks pulled from a public market source."
+    columns:
+      - name: symbol
+        tests:
+          - not_null
+      - name: trade_datetime
+        tests:
+          - not_null
+      - name: close_price
+        tests:
+          - not_null
+
+  - name: stg_market_index_prices
+    description: "Normalized market index data used to monitor broad market sentiment in India."
+    columns:
+      - name: symbol
+        tests:
+          - not_null
+      - name: trade_datetime
+        tests:
+          - not_null
+      - name: close_price
+        tests:
+          - not_null
