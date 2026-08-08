@@ -16,3 +16,4 @@ profiles.yml
 # IDE & OS
 .idea/
 .DS_Store
+dbt_internal_packages/
