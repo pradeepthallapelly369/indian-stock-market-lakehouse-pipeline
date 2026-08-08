@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "dbt-databricks-lakehouse": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "mcp/databricks_mcp_server.py"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}"
+      }
+    }
+  }
+}

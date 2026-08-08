@@ -1,0 +1,18 @@
+# dbt target & packages
+target/
+dbt_packages/
+logs/
+.dbt/
+.user.yml
+
+# Python & Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+profiles.yml
+
+# IDE & OS
+.idea/
+.DS_Store
